@@ -1,0 +1,10 @@
+Here we are taking two functions — one is a normal function greet(), and the other is a callback function sayBye().
+
+Function:
+A function is a block of code that is designed to perform a specific task and can be reused whenever needed.
+
+Callback Function:
+A callback function is a function that is passed as an argument to another function and is executed later, usually after that function has finished its task.
+
+In this example, sayBye is the callback function.
+It is passed to greet as an argument, and it is called after the greet function finishes execution — this is called a callback function.
